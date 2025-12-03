@@ -1,0 +1,17 @@
+.root {
+    -fx-border-width: 5px;
+    -fx-padding: 10px;
+    -fx-background-color: #242629;
+}
+.button {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-background-color: #16161a;
+    -fx-text-fill: white;
+}
+
+.window {
+    -fx-text-fill: white;
+    -fx-font-size: 40px;
+}
